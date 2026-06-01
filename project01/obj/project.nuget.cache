@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "51amg5SaYJ8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sohar\\Desktop\\back-end\\hotel_System_Task\\project01\\project01.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sohar\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}
